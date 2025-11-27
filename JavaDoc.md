@@ -11,4 +11,4 @@ To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
 
 `javadoc *.java`
 
-<img width="1917" height="1079" alt="image" src="https://github.com/user-attachments/assets/4681829b-fa5d-4aca-adeb-d9eb0070fddb" />
+<img width="1917" height="500" alt="image" src="https://github.com/user-attachments/assets/4681829b-fa5d-4aca-adeb-d9eb0070fddb" />
